@@ -1,0 +1,52 @@
+# Assignment / personal recordings — not for version control
+video/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+pip-wheel-metadata/
+
+# ML / local artifacts (if present outside forecasting-service)
+artifacts/
+*.joblib
+*.keras
+*.pt
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs & temp
+*.log
+tmp/
+temp/
+.cache/
+
+# Optional: case-study PDFs or large local data (uncomment if you do not want them in git)
+# case-study/
+# *.pdf
