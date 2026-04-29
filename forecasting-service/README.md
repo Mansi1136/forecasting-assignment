@@ -123,3 +123,6 @@ forecasting-service/
 
 - **Production hardening** would add authentication on `/admin/*`, structured logging, model registry in object storage, and async training jobs.
 - TensorFlow LSTM training time can be reduced by lowering `FC_LSTM_EPOCHS` (see `src/config.py` / env).
+
+## Author 
+Mansi
